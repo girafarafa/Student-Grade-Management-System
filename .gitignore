@@ -1,0 +1,24 @@
+# Medii virtuale (Virtual Environments)
+.venv/
+venv/
+env/
+ENV/
+
+# Fișiere compilate Python și cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Setări și cache IDE (PyCharm / VS Code)
+.idea/
+.vscode/
+
+# Fișiere de testare / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Fișiere sistem (Windows / macOS)
+Thumbs.db
+.DS_Store

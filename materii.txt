@@ -1,0 +1,6 @@
+100,Matematica,Prof. Ionescu
+101,Informatica,Prof. Popescu
+102,Fizica,Prof. Vasilescu
+103,Chimie,Prof. Georgescu
+104,Biologie,Prof. Dumitrescu
+105,geografie,prof. sergiu
